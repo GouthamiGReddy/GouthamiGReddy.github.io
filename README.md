@@ -11,4 +11,4 @@ A lightweight, zero-build personal portfolio showcasing projects, experience, an
 - **Embedded Curriculum Vitae:** Inline PDF viewer and one-click download
 
 ## Stack
-HTML5, CSS3, Vanilla JavaScript, GitHub Pages
+HTML5, CSS3, JavaScript, GitHub Pages
