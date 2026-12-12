@@ -191,7 +191,7 @@ const EXPERIENCE = [
         type: "Education",
         role: "B.Sc. in Data Science (Honours)",
         org: "CHRIST (Deemed to be) University, Pune – Lavasa",
-        period: "2024 – Present (Semester V)",
+        period: "2024 – Present (Semester VI)",
         desc: "Coursework in Machine Learning, Hypothesis Testing, Probability, Linear Algebra, DBMS, Geospatial Analytics, and Advanced Python. Awarded Extracurricular Excellence Scholarship (2025 & 2026)."
     },
     {
@@ -280,7 +280,7 @@ function createProjectCard(p) {
       </div>
     </div>
     <div class="card-actions">
-      <button class="card-btn" data-case="${p.id}">Read Case Study →</button>
+      <button class="card-btn" data-case="${p.id}">Project Overview →</button>
       <div class="card-links">
         ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noopener">Live ↗</a>` : ""}
         <a href="${p.repo}" target="_blank" rel="noopener">GitHub ↗</a>
@@ -365,79 +365,13 @@ document.querySelectorAll("#exp-pills .filter-pill").forEach(pill => {
     });
 });
 
-// Smart Resume Renderer (avoids 404 iframe when assets/resume.pdf is not uploaded yet)
-async function initResumeView() {
-    const container = document.getElementById("resume-container");
-    const actions = document.getElementById("resume-actions");
-    let pdfExists = false;
-
-    try {
-        const res = await fetch("assets/resume.pdf", { method: "HEAD" });
-        pdfExists = res.ok;
-    } catch (_) {
-        pdfExists = false;
-    }
-
-    if (pdfExists) {
-        actions.innerHTML = `<a href="assets/resume.pdf" download class="btn-primary">Download PDF ↓</a>`;
-        container.innerHTML = `
-      <div class="resume-meta">
-        <div>
-          <strong>Gouthami Gopala Reddy — Data Science &amp; Analytics Resume</strong>
-          <p class="muted">Includes internships (Environ Software, Unified Mentor), research projects, technical stack, and campus leadership.</p>
-        </div>
-        <a href="assets/resume.pdf" target="_blank" rel="noopener" class="pill-link">Open in New Tab ↗</a>
-      </div>
-      <div class="pdf-frame-wrap">
-        <iframe src="assets/resume.pdf" title="Gouthami Gopala Reddy Resume" class="pdf-frame"></iframe>
-      </div>
-    `;
-    } else {
-        container.innerHTML = `
-      <div class="resume-meta">
-        <div>
-          <strong>Gouthami Gopala Reddy — Curriculum Vitae Summary</strong>
-          <p class="muted">B.Sc. Data Science (Honours) · CHRIST (Deemed to be) University, Pune – Lavasa</p>
-        </div>
-        <div class="social-links" style="margin-top:0;">
-          <a href="https://www.linkedin.com/in/gouthami-gopala-reddy" target="_blank" rel="noopener" class="pill-link">LinkedIn Profile ↗</a>
-          <a href="https://github.com/GouthamiGReddy" target="_blank" rel="noopener" class="pill-link">GitHub Portfolio ↗</a>
-        </div>
-      </div>
-      <div class="skills-table">
-        <div class="skill-row">
-          <div class="skill-cat">Education</div>
-          <div class="skill-items"><strong>B.Sc. in Data Science (Honours)</strong>, CHRIST (Deemed to be) University, Pune – Lavasa (2024 – Present) · IB Diploma Programme, Ebenezer International School Bangalore (2024)</div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-cat">Internships</div>
-          <div class="skill-items"><strong>Analytics Engineer &amp; Software Development Intern</strong>, Environ Software Pvt. Ltd. (Jun – Aug 2026) · <strong>Data Analyst Intern</strong>, Unified Mentor Pvt. Ltd. (May – Aug 2026)</div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-cat">Core Domains</div>
-          <div class="skill-items">Biostatistics, R&amp;D Data Analytics, Biomedical Signal &amp; Image Processing, Geospatial Analytics, and Quality Assurance Systems</div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-cat">Leadership &amp; Honours</div>
-          <div class="skill-items">Student Council Representative (Data Science) · Team Lead, CAPS Connect Wide Wing · Department Representative, CPCG · SWO Hospitality · Extracurricular Excellence Scholarship (2025 &amp; 2026)</div>
-        </div>
-        <div class="skill-row">
-          <div class="skill-cat">Certifications</div>
-          <div class="skill-items">AWS Academy Graduate in Cloud Foundations (2026) · Basics of Biology, NPTEL (2026) · Database &amp; SQL, Infosys Springboard (2025) · Data Science Mentorship Programme, Launched Global (2025)</div>
-        </div>
-      </div>
-    `;
-    }
-}
-initResumeView();
-
-// Case Study Modal
+// Project Overview Modal
 const modal = document.getElementById("case-modal");
 function openModal(p) {
     document.getElementById("modal-cat").textContent = `${p.category.toUpperCase()} · ${p.year}`;
     document.getElementById("modal-title").textContent = p.title;
     document.getElementById("modal-body").innerHTML = `
-    <div class="modal-section"><h4>THE QUESTION</h4><p>${p.question}</p></div>
+    <div class="modal-section"><h4>PROBLEM STATEMENT</h4><p>${p.question}</p></div>
     <div class="modal-section"><h4>APPROACH &amp; ARCHITECTURE</h4><p>${p.approach}</p></div>
     <div class="modal-section"><h4>VALIDATION &amp; KEY OUTCOME</h4><p>${p.validation}</p></div>
     <div class="tag-row" style="margin-top:1rem;">${p.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>
@@ -456,4 +390,38 @@ function closeModal() {
 }
 document.getElementById("modal-close").addEventListener("click", closeModal);
 modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
-document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+
+// Contact / Email Modal
+const emailModal = document.getElementById("email-modal");
+document.querySelectorAll(".email-trigger").forEach(btn => {
+    btn.addEventListener("click", () => {
+        emailModal.classList.add("open");
+        emailModal.setAttribute("aria-hidden", "false");
+    });
+});
+
+function closeEmailModal() {
+    emailModal.classList.remove("open");
+    emailModal.setAttribute("aria-hidden", "true");
+}
+document.getElementById("email-modal-close").addEventListener("click", closeEmailModal);
+emailModal.addEventListener("click", e => { if (e.target === emailModal) closeEmailModal(); });
+
+const copyBtn = document.getElementById("copy-email-btn");
+copyBtn.addEventListener("click", async () => {
+    const email = document.getElementById("email-address-text").textContent.trim();
+    try {
+        await navigator.clipboard.writeText(email);
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => { copyBtn.textContent = "Copy"; }, 2000);
+    } catch (_) {
+        copyBtn.textContent = "Select & Ctrl+C";
+    }
+});
+
+document.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+        closeModal();
+        closeEmailModal();
+    }
+});
