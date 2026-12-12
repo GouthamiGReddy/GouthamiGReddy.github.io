@@ -8,7 +8,7 @@ A lightweight, zero-build personal portfolio showcasing projects, experience, an
 - **Editorial Light & Dark Modes:** Persistent theme toggle with warm monochrome typography
 - **Filterable Project Index:** Search and filter across 9 technical repositories with structured problem/approach/validation summaries
 - **Experience & Education Timeline:** Categorised record of internships, student leadership, and academic milestones
-- **Embedded Curriculum Vitae:** Inline PDF viewer and one-click download
+- **Embedded Resume:** Inline PDF viewer and one-click download
 
 ## Stack
 HTML5, CSS3, JavaScript, GitHub Pages
