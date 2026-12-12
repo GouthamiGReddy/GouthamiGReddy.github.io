@@ -207,12 +207,17 @@ body {
     font-size: 0.8rem;
 }
 
+.meta-list li {
+    display: grid;
+    grid-template-columns: 78px 1fr;
+    align-items: baseline;
+    column-gap: 0.35rem;
+}
+
 .meta-key {
     font-family: 'JetBrains Mono', monospace;
     font-size: 0.68rem;
     color: var(--text-muted);
-    display: inline-block;
-    width: 78px;
 }
 
 .social-links {
