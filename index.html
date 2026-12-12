@@ -54,18 +54,18 @@
             <p class="tagline">B.Sc. Data Science (Honours) · CHRIST (Deemed to be) University, Pune – Lavasa</p>
 
             <p class="bio-short">
-                Applying machine learning, statistical inference, biomedical signal &amp; image processing, and
-                geospatial modelling to healthcare and environmental systems.
+                Applying machine learning, statistical analysis, and geospatial modelling to <em>healthcare</em>,
+                <em>biology</em>, and <em>real-world data</em>.
             </p>
 
             <ul class="meta-list">
                 <li><span class="meta-key">BASE</span> Pune / Bengaluru, India</li>
-                <li><span class="meta-key">YEAR</span> Third Year (Semester V)</li>
+                <li><span class="meta-key">YEAR</span> Third Year (Semester VI)</li>
                 <li><span class="meta-key">LANGUAGES</span> English, Telugu, Hindi, Kannada</li>
             </ul>
 
             <div class="social-links">
-                <a href="mailto:gouthami01112006@gmail.com" class="pill-link">Email ↗</a>
+                <button type="button" class="pill-link email-trigger">Email ↗</button>
                 <a href="https://github.com/GouthamiGReddy" target="_blank" rel="noopener" class="pill-link">GitHub
                     ↗</a>
                 <a href="https://www.linkedin.com/in/gouthami-gopala-reddy" target="_blank" rel="noopener"
@@ -84,11 +84,14 @@
                         <em>clinical statistics</em>, and <em>spatial resilience</em>.
                     </h2>
                     <p class="lead">
-                        I am a third-year B.Sc. Data Science (Honours) undergraduate interested in
-                        <strong>Biostatistics, R&amp;D Data Analytics, and Quality Assurance Systems</strong>. My work
-                        spans physiological audio denoising with 1D convolutional autoencoders, computer vision
-                        pathology grading, multi-cyclone hospital evacuation routing, and large-scale epidemiological
-                        hypothesis testing.
+                        I am a third-year B.Sc. Data Science (Honours) student at CHRIST (Deemed to be) University, Pune
+                        – Lavasa, looking for
+                        sixth-semester internships in <strong>Biostatistics, R&amp;D Data Analytics, and Quality
+                            Assurance Systems</strong>.
+                        Through my internships and coursework, I have worked on practical projects ranging from lung
+                        sound denoising and
+                        medicinal leaf disease classification to cyclone flood mapping in Visakhapatnam and health
+                        survey analysis.
                     </p>
                     <div class="cta-row">
                         <button class="btn-primary" data-jump="projects">Explore All 9 Projects →</button>
@@ -112,7 +115,7 @@
             <section class="view" id="view-projects">
                 <div class="section-header top-flush">
                     <div>
-                        <p class="eyebrow">ARCHIVE &amp; CASE STUDIES</p>
+                        <p class="eyebrow">ARCHIVE &amp; TECHNICAL SUMMARIES</p>
                         <h2 class="section-title">Engineering &amp; Research Projects</h2>
                     </div>
                 </div>
@@ -157,14 +160,34 @@
                         <p class="eyebrow">CURRICULUM VITAE</p>
                         <h2 class="section-title">Resume</h2>
                     </div>
-                    <div id="resume-actions">
-                        <a href="mailto:gouthami01112006@gmail.com?subject=Resume%20Request%20%E2%80%94%20Gouthami%20Gopala%20Reddy"
-                            class="btn-primary">Request PDF via Email ↗</a>
+                    <div class="cta-row" style="margin-top:0;">
+                        <a href="assets/resume.pdf" target="_blank" rel="noopener" class="btn-secondary">Open PDF in New
+                            Tab ↗</a>
+                        <a href="assets/resume.pdf" download="Gouthami_Gopala_Reddy_Resume.pdf"
+                            class="btn-primary">Download PDF ↓</a>
                     </div>
                 </div>
 
-                <div class="resume-card" id="resume-container">
-                    <!-- Populated dynamically by app.js: renders PDF iframe if assets/resume.pdf exists, otherwise renders clean structured CV -->
+                <div class="resume-card">
+                    <div class="resume-meta">
+                        <div>
+                            <strong>Gouthami Gopala Reddy — Data Science &amp; Analytics Resume</strong>
+                            <p class="muted">B.Sc. Data Science (Honours) · CHRIST (Deemed to be) University, Pune –
+                                Lavasa</p>
+                        </div>
+                        <button type="button" class="pill-link email-trigger">Contact via Email ↗</button>
+                    </div>
+
+                    <div class="pdf-frame-wrap">
+                        <object data="assets/resume.pdf#view=FitH" type="application/pdf" class="pdf-frame">
+                            <div style="padding:2rem; text-align:center;">
+                                <p class="muted" style="margin-bottom:1rem;">Inline PDF preview is unavailable in this
+                                    browser.</p>
+                                <a href="assets/resume.pdf" target="_blank" rel="noopener" class="btn-primary">Open
+                                    Resume PDF ↗</a>
+                            </div>
+                        </object>
+                    </div>
                 </div>
             </section>
 
@@ -175,7 +198,7 @@
         </main>
     </div>
 
-    <!-- Case Study Modal -->
+    <!-- Project Overview Modal -->
     <div class="modal-backdrop" id="case-modal" aria-hidden="true">
         <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
             <div class="modal-head">
@@ -187,6 +210,36 @@
             </div>
             <div class="modal-body" id="modal-body"></div>
             <div class="modal-foot" id="modal-foot"></div>
+        </div>
+    </div>
+
+    <!-- Contact / Email Modal (works even without a desktop mail client) -->
+    <div class="modal-backdrop" id="email-modal" aria-hidden="true">
+        <div class="modal-card" style="max-width:460px;" role="dialog" aria-modal="true"
+            aria-labelledby="email-modal-title">
+            <div class="modal-head">
+                <div>
+                    <span class="mono-meta">DIRECT CONTACT</span>
+                    <h3 id="email-modal-title">Get in Touch</h3>
+                </div>
+                <button class="modal-close" id="email-modal-close" aria-label="Close contact modal">✕</button>
+            </div>
+            <div class="modal-body">
+                <p class="muted" style="margin-top:0.85rem;">
+                    Reach out regarding 6th-semester R&amp;D Data Analytics, Biostatistics, or Quality Assurance
+                    internship opportunities:
+                </p>
+                <div class="card-metric"
+                    style="display:flex; justify-content:space-between; align-items:center; gap:0.75rem; margin-top:1rem;">
+                    <span id="email-address-text">gouthami01112006@gmail.com</span>
+                    <button type="button" class="pill-link" id="copy-email-btn">Copy</button>
+                </div>
+            </div>
+            <div class="modal-foot">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=gouthami01112006@gmail.com" target="_blank"
+                    rel="noopener" class="btn-primary">Compose in Gmail ↗</a>
+                <a href="mailto:gouthami01112006@gmail.com" class="btn-secondary">Default Mail App ↗</a>
+            </div>
         </div>
     </div>
 
