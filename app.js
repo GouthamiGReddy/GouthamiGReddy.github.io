@@ -162,14 +162,14 @@ const EXPERIENCE = [
     {
         type: "Leadership",
         role: "Student Council Representative — Data Science",
-        org: "CHRIST (Deemed to be) University, Pune – Lavasa",
+        org: "CHRIST (Deemed to be) University, Pune - Lavasa",
         period: "Sep 2026 – Present",
         desc: "Representing the B.Sc. Data Science cohort between students and faculty; coordinated campus-wide student operations including the Winter Vacation Bus Service."
     },
     {
         type: "Leadership",
         role: "Team Lead — Connect Wide Wing",
-        org: "Centre for Academic and Professional Support (CAPS), CHRIST University",
+        org: "Centre for Academic and Professional Support (CAPS), CHRIST (Deemed to be) University, Pune - Lavasa",
         period: "Sep 2024 – May 2026",
         desc: "Spearheaded CAPS Week 2025 and alumni-postgraduate mentorship initiatives across academic departments."
     },
@@ -190,7 +190,7 @@ const EXPERIENCE = [
     {
         type: "Education",
         role: "B.Sc. in Data Science (Honours)",
-        org: "CHRIST (Deemed to be) University, Pune – Lavasa",
+        org: "CHRIST (Deemed to be) University, Pune - Lavasa",
         period: "2024 – Present (Semester VI)",
         desc: "Coursework in Machine Learning, Hypothesis Testing, Probability, Linear Algebra, DBMS, Geospatial Analytics, and Advanced Python. Awarded Extracurricular Excellence Scholarship (2025 & 2026)."
     },
