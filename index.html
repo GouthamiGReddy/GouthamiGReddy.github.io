@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gouthami Gopala Reddy — Data Science & Biostatistics Portfolio</title>
+    <meta name="description"
+        content="B.Sc. Data Science (Honours) undergraduate at CHRIST University Pune – Lavasa. Portfolio in Biostatistics, Biomedical Signal/Image Processing, and Geospatial Analytics." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- Top Editorial Utility Bar -->
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="status-group">
+                <span class="status-dot"></span>
+                <span class="mono-meta">OPEN TO 6TH-SEM R&amp;D / BIOSTATISTICS INTERNSHIPS</span>
+                <span class="divider">·</span>
+                <span class="mono-meta" id="ist-clock">PUNE / BENGALURU · IST</span>
+            </div>
+
+            <nav class="main-nav" aria-label="Primary">
+                <button class="nav-btn active" data-view="home">Home</button>
+                <button class="nav-btn" data-view="projects">Projects</button>
+                <button class="nav-btn" data-view="experience">Experience</button>
+                <button class="nav-btn" data-view="resume">Resume</button>
+            </nav>
+
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme"
+                title="Switch Light / Dark Mode">
+                <span class="mono-meta" id="theme-label">DARK</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Two-Column Editorial Layout -->
+    <div class="layout">
+        <!-- Persistent Left Sidebar -->
+        <aside class="sidebar">
+            <div class="avatar-wrap">
+                <img src="assets/avatar.jpg" alt="Gouthami Gopala Reddy"
+                    onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';" />
+                <div class="avatar-fallback" id="avatar-fallback">GR</div>
+            </div>
+
+            <h1 class="name">Gouthami Gopala Reddy</h1>
+            <p class="tagline">B.Sc. Data Science (Honours) · CHRIST (Deemed to be) University, Pune – Lavasa</p>
+
+            <p class="bio-short">
+                Applying machine learning, statistical inference, biomedical signal &amp; image processing, and
+                geospatial modeling to healthcare and environmental systems.
+            </p>
+
+            <ul class="meta-list">
+                <li><span class="meta-key">BASE</span> Pune / Bengaluru, India</li>
+                <li><span class="meta-key">CGPA</span> 3.44 / 4.0 (Semester V)</li>
+                <li><span class="meta-key">LANGUAGES</span> English, Telugu, Hindi, Kannada</li>
+            </ul>
+
+            <div class="social-links">
+                <a href="mailto:gouthami01112006@gmail.com" class="pill-link">Email ↗</a>
+                <a href="https://github.com/GouthamiGReddy" target="_blank" rel="noopener" class="pill-link">GitHub
+                    ↗</a>
+                <a href="https://www.linkedin.com/in/gouthami-gopala-reddy" target="_blank" rel="noopener"
+                    class="pill-link">LinkedIn ↗</a>
+            </div>
+        </aside>
+
+        <!-- Dynamic View Container -->
+        <main class="content">
+            <!-- VIEW 1: HOME -->
+            <section class="view active" id="view-home">
+                <div class="hero-block">
+                    <p class="eyebrow">PORTFOLIO INDEX · 2024 – 2026</p>
+                    <h2 class="editorial-heading">
+                        Building reproducible data science pipelines across <em>biomedical diagnostics</em>,
+                        <em>clinical statistics</em>, and <em>spatial resilience</em>.
+                    </h2>
+                    <p class="lead">
+                        I am a third-year B.Sc. Data Science (Honours) undergraduate interested in
+                        <strong>Biostatistics, R&amp;D Data Analytics, and Quality Assurance Systems</strong>. My work
+                        spans physiological audio denoising with 1D convolutional autoencoders, computer vision
+                        pathology grading, multi-cyclone hospital evacuation routing, and large-scale epidemiological
+                        hypothesis testing.
+                    </p>
+                    <div class="cta-row">
+                        <button class="btn-primary" data-jump="projects">Explore All 9 Projects →</button>
+                        <button class="btn-secondary" data-jump="resume">View Resume</button>
+                    </div>
+                </div>
+
+                <div class="section-header">
+                    <h3>Selected Work</h3>
+                    <button class="text-link" data-jump="projects">View full index (9) →</button>
+                </div>
+                <div class="projects-grid" id="featured-grid"></div>
+
+                <div class="section-header">
+                    <h3>Technical Stack</h3>
+                </div>
+                <div class="skills-table" id="skills-table"></div>
+            </section>
+
+            <!-- VIEW 2: ALL PROJECTS -->
+            <section class="view" id="view-projects">
+                <div class="section-header top-flush">
+                    <div>
+                        <p class="eyebrow">ARCHIVE &amp; CASE STUDIES</p>
+                        <h2 class="section-title">Engineering &amp; Research Projects</h2>
+                    </div>
+                </div>
+
+                <div class="filter-bar">
+                    <input type="search" id="project-search"
+                        placeholder="Search by method, tool, or domain (e.g., PyTorch, QGIS, SciPy)..." />
+                    <div class="filter-pills" id="filter-pills">
+                        <button class="filter-pill active" data-cat="All">All (9)</button>
+                        <button class="filter-pill" data-cat="Biomedical & Health">Biomedical &amp; Health</button>
+                        <button class="filter-pill" data-cat="CV & Signal">CV &amp; Signal</button>
+                        <button class="filter-pill" data-cat="Geospatial">Geospatial</button>
+                        <button class="filter-pill" data-cat="ML & Algorithms">ML &amp; Algorithms</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid" id="all-projects-grid"></div>
+            </section>
+
+            <!-- VIEW 3: EXPERIENCE & LEADERSHIP -->
+            <section class="view" id="view-experience">
+                <div class="section-header top-flush">
+                    <div>
+                        <p class="eyebrow">RECORD · 2022 – 2026</p>
+                        <h2 class="section-title">Experience, Leadership &amp; Education</h2>
+                    </div>
+                    <div class="filter-pills" id="exp-pills">
+                        <button class="filter-pill active" data-exp="All">All</button>
+                        <button class="filter-pill" data-exp="Internship">Internships</button>
+                        <button class="filter-pill" data-exp="Leadership">Leadership</button>
+                        <button class="filter-pill" data-exp="Education">Education &amp; Honors</button>
+                    </div>
+                </div>
+
+                <div class="timeline" id="experience-timeline"></div>
+            </section>
+
+            <!-- VIEW 4: RESUME -->
+            <section class="view" id="view-resume">
+                <div class="section-header top-flush">
+                    <div>
+                        <p class="eyebrow">CURRICULUM VITAE</p>
+                        <h2 class="section-title">Resume</h2>
+                    </div>
+                    <a href="assets/resume.pdf" download class="btn-primary">Download PDF ↓</a>
+                </div>
+
+                <div class="resume-card">
+                    <div class="resume-meta">
+                        <div>
+                            <strong>Gouthami Gopala Reddy — Data Science &amp; Analytics Resume</strong>
+                            <p class="muted">Includes internships (Environ Software, Unified Mentor), research projects,
+                                technical stack, and campus leadership.</p>
+                        </div>
+                        <a href="assets/resume.pdf" target="_blank" rel="noopener" class="pill-link">Open in New Tab
+                            ↗</a>
+                    </div>
+                    <div class="pdf-frame-wrap">
+                        <iframe src="assets/resume.pdf" title="Gouthami Gopala Reddy Resume" class="pdf-frame"></iframe>
+                        <p class="pdf-fallback">Place your exported resume PDF at <code>assets/resume.pdf</code> to
+                            enable inline preview.</p>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <span>© 2026 Gouthami Gopala Reddy</span>
+                <span class="mono-meta">BUILT WITH VANILLA HTML · CSS · JS</span>
+            </footer>
+        </main>
+    </div>
+
+    <!-- Case Study Modal (Pradyumna-inspired Question -> Approach -> Validation layout) -->
+    <div class="modal-backdrop" id="case-modal" aria-hidden="true">
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <div class="modal-head">
+                <div>
+                    <span class="mono-meta" id="modal-cat">CATEGORY · YEAR</span>
+                    <h3 id="modal-title">Project Title</h3>
+                </div>
+                <button class="modal-close" id="modal-close" aria-label="Close modal">✕</button>
+            </div>
+            <div class="modal-body" id="modal-body"></div>
+            <div class="modal-foot" id="modal-foot"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
