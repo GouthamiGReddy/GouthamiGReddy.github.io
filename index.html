@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en-GB" data-theme="light">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Gouthami Gopala Reddy — Data Science & Biostatistics Portfolio</title>
+    <title>Gouthami Gopala Reddy — Data Science &amp; Biostatistics Portfolio</title>
     <meta name="description"
         content="B.Sc. Data Science (Honours) undergraduate at CHRIST University Pune – Lavasa. Portfolio in Biostatistics, Biomedical Signal/Image Processing, and Geospatial Analytics." />
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
                 <button class="nav-btn" data-view="resume">Resume</button>
             </nav>
 
-            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle color theme"
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle colour theme"
                 title="Switch Light / Dark Mode">
                 <span class="mono-meta" id="theme-label">DARK</span>
             </button>
@@ -55,12 +55,12 @@
 
             <p class="bio-short">
                 Applying machine learning, statistical inference, biomedical signal &amp; image processing, and
-                geospatial modeling to healthcare and environmental systems.
+                geospatial modelling to healthcare and environmental systems.
             </p>
 
             <ul class="meta-list">
                 <li><span class="meta-key">BASE</span> Pune / Bengaluru, India</li>
-                <li><span class="meta-key">CGPA</span> 3.44 / 4.0 (Semester V)</li>
+                <li><span class="meta-key">YEAR</span> Third Year (Semester V)</li>
                 <li><span class="meta-key">LANGUAGES</span> English, Telugu, Hindi, Kannada</li>
             </ul>
 
@@ -143,7 +143,7 @@
                         <button class="filter-pill active" data-exp="All">All</button>
                         <button class="filter-pill" data-exp="Internship">Internships</button>
                         <button class="filter-pill" data-exp="Leadership">Leadership</button>
-                        <button class="filter-pill" data-exp="Education">Education &amp; Honors</button>
+                        <button class="filter-pill" data-exp="Education">Education &amp; Honours</button>
                     </div>
                 </div>
 
@@ -157,24 +157,14 @@
                         <p class="eyebrow">CURRICULUM VITAE</p>
                         <h2 class="section-title">Resume</h2>
                     </div>
-                    <a href="assets/resume.pdf" download class="btn-primary">Download PDF ↓</a>
+                    <div id="resume-actions">
+                        <a href="mailto:gouthami01112006@gmail.com?subject=Resume%20Request%20%E2%80%94%20Gouthami%20Gopala%20Reddy"
+                            class="btn-primary">Request PDF via Email ↗</a>
+                    </div>
                 </div>
 
-                <div class="resume-card">
-                    <div class="resume-meta">
-                        <div>
-                            <strong>Gouthami Gopala Reddy — Data Science &amp; Analytics Resume</strong>
-                            <p class="muted">Includes internships (Environ Software, Unified Mentor), research projects,
-                                technical stack, and campus leadership.</p>
-                        </div>
-                        <a href="assets/resume.pdf" target="_blank" rel="noopener" class="pill-link">Open in New Tab
-                            ↗</a>
-                    </div>
-                    <div class="pdf-frame-wrap">
-                        <iframe src="assets/resume.pdf" title="Gouthami Gopala Reddy Resume" class="pdf-frame"></iframe>
-                        <p class="pdf-fallback">Place your exported resume PDF at <code>assets/resume.pdf</code> to
-                            enable inline preview.</p>
-                    </div>
+                <div class="resume-card" id="resume-container">
+                    <!-- Populated dynamically by app.js: renders PDF iframe if assets/resume.pdf exists, otherwise renders clean structured CV -->
                 </div>
             </section>
 
@@ -185,7 +175,7 @@
         </main>
     </div>
 
-    <!-- Case Study Modal (Pradyumna-inspired Question -> Approach -> Validation layout) -->
+    <!-- Case Study Modal -->
     <div class="modal-backdrop" id="case-modal" aria-hidden="true">
         <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
             <div class="modal-head">

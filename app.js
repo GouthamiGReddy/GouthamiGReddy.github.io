@@ -26,7 +26,7 @@ const PROJECTS = [
         repo: "https://github.com/GouthamiGReddy/neem-leaf-disease-cv-classifier",
         demo: null,
         question: "How can medicinal leaf pathology be classified and graded for infection severity without heavy deep-learning compute overhead?",
-        approach: "Isolated leaf foregrounds via CIELAB color-space thresholding and Otsu binarization, aligned leaf axes with PCA, matched diseased leaves against healthy references using IoU, and engineered 29 color, Laplacian texture, and lesion-geometry features.",
+        approach: "Isolated leaf foregrounds via CIELAB colour-space thresholding and Otsu binarisation, aligned leaf axes with PCA, matched diseased leaves against healthy references using IoU, and engineered 29 colour, Laplacian texture, and lesion-geometry features.",
         validation: "Achieved 99.44% test accuracy across Neem_Healthy, Neem_Spot, Neem_Web_Blight, and Neem_Yellow, paired with a Tkinter/Matplotlib diagnostic viewer outputting Stages 0–4 severity scores."
     },
     {
@@ -35,8 +35,8 @@ const PROJECTS = [
         category: "Geospatial",
         year: "2026",
         featured: true,
-        summary: "Multi-year cyclone flood modeling (2014 Hudhud, 2018 Titli/Phethai, 2021 Gulab) across 1,048 km² and flood-aware emergency hospital routing in Streamlit.",
-        metric: "1,048 km² modeled in UTM 44N · Interactive NetworkX dry-road evacuation router",
+        summary: "Multi-year cyclone flood modelling (2014 Hudhud, 2018 Titli/Phethai, 2021 Gulab) across 1,048 km² and flood-aware emergency hospital routing in Streamlit.",
+        metric: "1,048 km² modelled in UTM 44N · Interactive NetworkX dry-road evacuation router",
         tags: ["Python", "QGIS", "Google Earth Engine", "GeoPandas", "NetworkX", "Streamlit"],
         repo: "https://github.com/GouthamiGReddy/vizag-cyclone-healthcare-accessibility",
         demo: null,
@@ -46,7 +46,7 @@ const PROJECTS = [
     },
     {
         id: "upi-categorizer",
-        title: "Multimodal UPI Expense Auto-Categorizer",
+        title: "Multimodal UPI Expense Auto-Categoriser",
         category: "ML & Algorithms",
         year: "2026",
         featured: true,
@@ -55,8 +55,8 @@ const PROJECTS = [
         tags: ["Python", "PyTorch", "TF-IDF", "Scikit-Learn", "Tkinter"],
         repo: "https://github.com/GouthamiGReddy/upi-expense-autocategorizer",
         demo: null,
-        question: "Can noisy, abbreviated Indian UPI merchant strings be accurately categorized by fusing subword text patterns with transaction amount distributions?",
-        approach: "Combined 3-to-5 character n-gram TF-IDF vectors with debit/credit flags and log1p-transformed, StandardScaler-normalized amounts inside a PyTorch MultimodalUPIClassifier.",
+        question: "Can noisy, abbreviated Indian UPI merchant strings be accurately categorised by fusing subword text patterns with transaction amount distributions?",
+        approach: "Combined 3-to-5 character n-gram TF-IDF vectors with debit/credit flags and log1p-transformed, StandardScaler-normalised amounts inside a PyTorch MultimodalUPIClassifier.",
         validation: "Reached 96.57% test accuracy across Food, Grocery, Shopping & Utilities, Transfers, and Travel, integrated into a Tkinter app supporting batch CSV statement summaries and low-confidence review flags."
     },
     {
@@ -65,14 +65,14 @@ const PROJECTS = [
         category: "Biomedical & Health",
         year: "2026",
         featured: true,
-        summary: "Parametric and non-parametric statistical inference analyzing Body Mass Index distributions across diabetes cohorts in 70,692 CDC BRFSS survey records.",
+        summary: "Parametric and non-parametric statistical inference analysing Body Mass Index distributions across diabetes cohorts in 70,692 CDC BRFSS survey records.",
         metric: "n = 70,692 records · Welch's two-sample t-test & manual SE verification (p < 0.001)",
         tags: ["Python", "SciPy", "Pandas", "Statistical Inference", "Seaborn"],
         repo: "https://github.com/GouthamiGReddy/diabetes-bmi-hypothesis-testing",
         demo: null,
         question: "Is there a statistically significant difference in Body Mass Index (BMI) between non-diabetic and prediabetic/diabetic cohorts across population-scale survey data?",
         approach: "Evaluated distributional skewness and variance heterogeneity using Shapiro-Wilk tests and KDE/Q-Q diagnostics before running Welch's two-sample t-test with unequal variance.",
-        validation: "Cross-verified SciPy t-statistics against analytical standard-error formulas, establishing a statistically significant BMI elevation in the diabetic/prediabetic cohort (p < 0.001)."
+        validation: "Cross-verified SciPy t-statistics against analytical standard-error formulae, establishing a statistically significant BMI elevation in the diabetic/prediabetic cohort (p < 0.001)."
     },
     {
         id: "michaelis-menten",
@@ -80,13 +80,13 @@ const PROJECTS = [
         category: "Biomedical & Health",
         year: "2026",
         featured: true,
-        summary: "Computational biochemistry simulation modeling enzyme reaction velocity, substrate saturation asymptotes, and partial-derivative sensitivity.",
+        summary: "Computational biochemistry simulation modelling enzyme reaction velocity, substrate saturation asymptotes, and partial-derivative sensitivity.",
         metric: "Models V0 saturation curves, Km markers & first-to-zero-order rate transitions",
         tags: ["Python", "NumPy", "Matplotlib", "Biostatistics"],
         repo: "https://github.com/GouthamiGReddy/michaelis-menten-enzyme-kinetics",
         demo: null,
         question: "How does catalytic reaction velocity respond across substrate concentration regimes near and beyond the Michaelis constant (Km)?",
-        approach: "Implemented parameterized Michaelis-Menten velocity equations and analytical partial derivatives (dV0/d[S]) in NumPy to trace saturation dynamics.",
+        approach: "Implemented parameterised Michaelis-Menten velocity equations and analytical partial derivatives (dV0/d[S]) in NumPy to trace saturation dynamics.",
         validation: "Generated annotated saturation and rate-sensitivity curves highlighting half-maximal velocity thresholds and catalytic efficiency regimes."
     },
     {
@@ -95,13 +95,13 @@ const PROJECTS = [
         category: "Biomedical & Health",
         year: "2026",
         featured: false,
-        summary: "Binary medical classification neural network built with TensorFlow/Keras Sequential API on 30 standardized cell nuclei features.",
+        summary: "Binary medical classification neural network built with TensorFlow/Keras Sequential API on 30 standardised cell nuclei features.",
         metric: "95.61% test accuracy (641 trainable parameters) on Breast Cancer Wisconsin dataset",
         tags: ["Python", "TensorFlow", "Keras", "Scikit-Learn"],
         repo: "https://github.com/GouthamiGReddy/breast-cancer-mlp-classifier",
         demo: null,
-        question: "How effectively can a compact, regularized multilayer perceptron separate malignant and benign cell nuclei profiles on small clinical tabular datasets?",
-        approach: "Applied stratified 80/20 splitting, StandardScaler normalization, and a 3-layer ReLU/Sigmoid network trained with Adam and binary cross-entropy.",
+        question: "How effectively can a compact, regularised multilayer perceptron separate malignant and benign cell nuclei profiles on small clinical tabular datasets?",
+        approach: "Applied stratified 80/20 splitting, StandardScaler normalisation, and a 3-layer ReLU/Sigmoid network trained with Adam and binary cross-entropy.",
         validation: "Converged to 99.27% training accuracy and 95.61% unseen test accuracy (test loss 0.1058) with calibrated class probabilities."
     },
     {
@@ -110,7 +110,7 @@ const PROJECTS = [
         category: "ML & Algorithms",
         year: "2026",
         featured: false,
-        summary: "Zero-dependency browser visualizer demonstrating Branch & Bound cost-matrix reduction and live SVG state-space tree pruning.",
+        summary: "Zero-dependency browser visualiser demonstrating Branch & Bound cost-matrix reduction and live SVG state-space tree pruning.",
         metric: "Live interactive web app with step-by-step playback & custom graph builder",
         tags: ["HTML5", "CSS3", "Vanilla JS", "SVG", "Algorithms"],
         repo: "https://github.com/GouthamiGReddy/tsp-branch-and-bound-visualizer",
@@ -125,7 +125,7 @@ const PROJECTS = [
         category: "ML & Algorithms",
         year: "2026",
         featured: false,
-        summary: "End-to-end exploratory data analysis, missing-value imputation, and supervised modeling across global regional gaming markets.",
+        summary: "End-to-end exploratory data analysis, missing-value imputation, and supervised modelling across global regional gaming markets.",
         metric: "Multi-region comparative analysis & supervised regression/classification pipelines",
         tags: ["Python", "Pandas", "Scikit-Learn", "Matplotlib", "Seaborn"],
         repo: "https://github.com/GouthamiGReddy/video-game-sales-ml-analysis",
@@ -176,9 +176,9 @@ const EXPERIENCE = [
     {
         type: "Leadership",
         role: "Department Representative & SWO Hospitality Member",
-        org: "Center for Placement & Career Guidance (CPCG) & Student Welfare Office",
+        org: "Centre for Placement & Career Guidance (CPCG) & Student Welfare Office",
         period: "Aug 2024 – Present",
-        desc: "Organized HR VISTA 2025, resume clinics, mock interviews, and university-wide hospitality operations."
+        desc: "Organised HR VISTA 2025, resume clinics, mock interviews, and university-wide hospitality operations."
     },
     {
         type: "Leadership",
@@ -189,7 +189,7 @@ const EXPERIENCE = [
     },
     {
         type: "Education",
-        role: "B.Sc. in Data Science (Honours) · CGPA 3.44 / 4.0",
+        role: "B.Sc. in Data Science (Honours)",
         org: "CHRIST (Deemed to be) University, Pune – Lavasa",
         period: "2024 – Present (Semester V)",
         desc: "Coursework in Machine Learning, Hypothesis Testing, Probability, Linear Algebra, DBMS, Geospatial Analytics, and Advanced Python. Awarded Extracurricular Excellence Scholarship (2025 & 2026)."
@@ -199,7 +199,7 @@ const EXPERIENCE = [
         role: "International Baccalaureate Diploma Programme (IBDP) & ICSE",
         org: "Ebenezer International School Bangalore",
         period: "Graduated Jul 2024",
-        desc: "Completed IBDP (Biology, Computer Science, Mathematics AI, Economics, English A, Spanish ab initio) and ICSE (87.4%)."
+        desc: "Completed the IB Diploma Programme (Biology, Computer Science, Mathematics AI, Economics, English A, Spanish ab initio) and ICSE."
     }
 ];
 
@@ -208,7 +208,7 @@ function updateClock() {
     const el = document.getElementById("ist-clock");
     if (!el) return;
     const now = new Date();
-    const timeStr = now.toLocaleTimeString("en-IN", {
+    const timeStr = now.toLocaleTimeString("en-GB", {
         timeZone: "Asia/Kolkata",
         hour: "2-digit",
         minute: "2-digit",
@@ -234,14 +234,17 @@ themeBtn.addEventListener("click", () => {
     themeLabel.textContent = next === "light" ? "DARK" : "LIGHT";
 });
 
-// View Switching
-function switchView(viewName) {
+// View Switching with URL Hash Support
+function switchView(viewName, updateHash = true) {
+    const validViews = ["home", "projects", "experience", "resume"];
+    const chosen = validViews.includes(viewName) ? viewName : "home";
     document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
     document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
-    const target = document.getElementById(`view-${viewName}`);
-    const btn = document.querySelector(`.nav-btn[data-view="${viewName}"]`);
+    const target = document.getElementById(`view-${chosen}`);
+    const btn = document.querySelector(`.nav-btn[data-view="${chosen}"]`);
     if (target) target.classList.add("active");
     if (btn) btn.classList.add("active");
+    if (updateHash) history.replaceState(null, "", chosen === "home" ? "#" : `#${chosen}`);
     window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
@@ -251,6 +254,13 @@ document.querySelectorAll(".nav-btn").forEach(btn => {
 document.querySelectorAll("[data-jump]").forEach(btn => {
     btn.addEventListener("click", () => switchView(btn.dataset.jump));
 });
+window.addEventListener("hashchange", () => {
+    const hashView = location.hash.replace("#", "");
+    if (hashView) switchView(hashView, false);
+});
+if (location.hash) {
+    switchView(location.hash.replace("#", ""), false);
+}
 
 // Render Project Cards
 function createProjectCard(p) {
@@ -354,6 +364,72 @@ document.querySelectorAll("#exp-pills .filter-pill").forEach(pill => {
         renderExperience(pill.dataset.exp);
     });
 });
+
+// Smart Resume Renderer (avoids 404 iframe when assets/resume.pdf is not uploaded yet)
+async function initResumeView() {
+    const container = document.getElementById("resume-container");
+    const actions = document.getElementById("resume-actions");
+    let pdfExists = false;
+
+    try {
+        const res = await fetch("assets/resume.pdf", { method: "HEAD" });
+        pdfExists = res.ok;
+    } catch (_) {
+        pdfExists = false;
+    }
+
+    if (pdfExists) {
+        actions.innerHTML = `<a href="assets/resume.pdf" download class="btn-primary">Download PDF ↓</a>`;
+        container.innerHTML = `
+      <div class="resume-meta">
+        <div>
+          <strong>Gouthami Gopala Reddy — Data Science &amp; Analytics Resume</strong>
+          <p class="muted">Includes internships (Environ Software, Unified Mentor), research projects, technical stack, and campus leadership.</p>
+        </div>
+        <a href="assets/resume.pdf" target="_blank" rel="noopener" class="pill-link">Open in New Tab ↗</a>
+      </div>
+      <div class="pdf-frame-wrap">
+        <iframe src="assets/resume.pdf" title="Gouthami Gopala Reddy Resume" class="pdf-frame"></iframe>
+      </div>
+    `;
+    } else {
+        container.innerHTML = `
+      <div class="resume-meta">
+        <div>
+          <strong>Gouthami Gopala Reddy — Curriculum Vitae Summary</strong>
+          <p class="muted">B.Sc. Data Science (Honours) · CHRIST (Deemed to be) University, Pune – Lavasa</p>
+        </div>
+        <div class="social-links" style="margin-top:0;">
+          <a href="https://www.linkedin.com/in/gouthami-gopala-reddy" target="_blank" rel="noopener" class="pill-link">LinkedIn Profile ↗</a>
+          <a href="https://github.com/GouthamiGReddy" target="_blank" rel="noopener" class="pill-link">GitHub Portfolio ↗</a>
+        </div>
+      </div>
+      <div class="skills-table">
+        <div class="skill-row">
+          <div class="skill-cat">Education</div>
+          <div class="skill-items"><strong>B.Sc. in Data Science (Honours)</strong>, CHRIST (Deemed to be) University, Pune – Lavasa (2024 – Present) · IB Diploma Programme, Ebenezer International School Bangalore (2024)</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">Internships</div>
+          <div class="skill-items"><strong>Analytics Engineer &amp; Software Development Intern</strong>, Environ Software Pvt. Ltd. (Jun – Aug 2026) · <strong>Data Analyst Intern</strong>, Unified Mentor Pvt. Ltd. (May – Aug 2026)</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">Core Domains</div>
+          <div class="skill-items">Biostatistics, R&amp;D Data Analytics, Biomedical Signal &amp; Image Processing, Geospatial Analytics, and Quality Assurance Systems</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">Leadership &amp; Honours</div>
+          <div class="skill-items">Student Council Representative (Data Science) · Team Lead, CAPS Connect Wide Wing · Department Representative, CPCG · SWO Hospitality · Extracurricular Excellence Scholarship (2025 &amp; 2026)</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-cat">Certifications</div>
+          <div class="skill-items">AWS Academy Graduate in Cloud Foundations (2026) · Basics of Biology, NPTEL (2026) · Database &amp; SQL, Infosys Springboard (2025) · Data Science Mentorship Programme, Launched Global (2025)</div>
+        </div>
+      </div>
+    `;
+    }
+}
+initResumeView();
 
 // Case Study Modal
 const modal = document.getElementById("case-modal");
