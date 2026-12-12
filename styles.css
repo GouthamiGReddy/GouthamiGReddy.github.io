@@ -575,13 +575,8 @@ body {
     padding: 1.15rem 1.25rem;
 }
 
-.exp-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 1rem;
-    flex-wrap: wrap;
-}
+.exp-top { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 1rem; }
+.exp-top > .mono-meta { white-space: nowrap; text-align: right; }
 
 .exp-role {
     font-weight: 700;
